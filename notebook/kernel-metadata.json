@@ -1,0 +1,16 @@
+{
+    "id": "hideshoyama/med-gemma-starter",
+    "title": "Med-Gemma Starter",
+    "code_file": "starter_notebook.ipynb",
+    "language": "python",
+    "kernel_type": "notebook",
+    "is_private": "true",
+    "enable_gpu": "true",
+    "enable_internet": "true",
+    "dataset_sources": [],
+    "competition_sources": [
+        "med-gemma-impact-challenge"
+    ],
+    "kernel_sources": [],
+    "model_sources": []
+}
